@@ -30,16 +30,14 @@ All of them run on infrastructure I set up and maintain: Docker Compose behind C
 ## 🧠 AI / Platform engineering
 
 - **MCP (Model Context Protocol)**: custom servers for GitHub, PostgreSQL and Kubernetes
-- **RAG and agents**: production pipelines with evals (LangSmith), LangChain / LlamaIndex
-- **CI/CD and delivery**: GitOps, feature flags, chaos engineering, DORA metrics (Harness, GitHub Actions)
-- **Developer feedback loops and observability**: OpenTelemetry, Grafana, Sentry
+- **Harness CI/CD**: GitOps, feature flags, chaos engineering, DORA metrics
+- **Loop engineering**: developer feedback loops, observability (OpenTelemetry, Grafana)
 
 ## 🛠️ Core stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -48,9 +46,6 @@ All of them run on infrastructure I set up and maintain: Docker Compose behind C
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Linux](https://img.shields.io/badge/GNU%2FLinux-FCC624?style=flat-square&logo=linux&logoColor=black)
