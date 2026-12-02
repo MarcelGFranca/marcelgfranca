@@ -29,9 +29,9 @@ All of them run on infrastructure I set up and maintain: Docker Compose behind C
 
 ## 🧠 AI / Platform engineering
 
-- **MCP (Model Context Protocol)**: custom servers for GitHub, PostgreSQL and Kubernetes
-- **Harness CI/CD**: GitOps, feature flags, chaos engineering, DORA metrics
-- **Loop engineering**: developer feedback loops, observability (OpenTelemetry, Grafana)
+- **MCP (Model Context Protocol)**: custom servers for GitHub and PostgreSQL
+- **Harness CI/CD**: GitOps, feature flags
+- **Loop engineering**: developer feedback loops, observability
 
 ## 🛠️ Core stack
 
