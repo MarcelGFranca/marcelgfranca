@@ -5,6 +5,8 @@
 **Full stack web developer from Belo Horizonte, Brazil.**
 I build products from scratch and ship them: backend, frontend, mobile, games and the infrastructure that runs it all.
 
+🌎 **Experienced in remote work and open to remote roles with teams anywhere in the world.**
+
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
